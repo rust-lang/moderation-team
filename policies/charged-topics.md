@@ -48,7 +48,7 @@ This does not mean *you* need to discuss that topic, but the topic needs to have
 
 While having discussions, it is rather common that new ideas or new views on situations are discovered, or old ideas apply to the new situation, or... There are multiple ways to discuss that:
 
-* If it seems in-line with the current ongoing discussion, bring it up. Others may disagree with your assessment, or still have sth else they want to finish discussing, go to the next bullet point in that case
+* If it seems in-line with the current ongoing discussion, bring it up. Others may disagree with your assessment, or still have something else they want to finish discussing, go to the next bullet point in that case
 * If there is any reason to hold the discussion in the same thread, start a new thread and link to the original discussion and to the new topic from the original discussion. It is usually easier to jump between linked discussions than try to separate them again later, especially if more than two people are talking and there may be multiple discussions going on in one thread
 
 ### Helping each other
